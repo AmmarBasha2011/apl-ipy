@@ -3,7 +3,7 @@
  "package": "IPy",
  "version": "1.0.0",
  "title": "مكتبة ipy للغة APL",
- "description": "مكتبة IPy للغة APL. كلمات عربية للغة APL تلف حزمة IPy.",
+ "description": "إدارة عناوين IPv4 وIPv6 وشبكاتها بأسماء عربية: الأسماء العكسية وتحويلها.",
  "entry": "ipy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
